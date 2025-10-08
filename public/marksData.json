@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Rafi",
+        "physics": 85,
+        "chemistry": 78,
+        "math": 90
+    },
+    {
+        "id": 2,
+        "name": "Ayesha",
+        "physics": 92,
+        "chemistry": 88,
+        "math": 95
+    },
+    {
+        "id": 3,
+        "name": "Sharafat",
+        "physics": 75,
+        "chemistry": 82,
+        "math": 80
+    },
+    {
+        "id": 4,
+        "name": "Samiul",
+        "physics": 89,
+        "chemistry": 91,
+        "math": 87
+    },
+    {
+        "id": 5,
+        "name": "Mitu",
+        "physics": 68,
+        "chemistry": 72,
+        "math": 70
+    },
+    {
+        "id": 6,
+        "name": "Tariq",
+        "physics": 95,
+        "chemistry": 89,
+        "math": 93
+    },
+    {
+        "id": 7,
+        "name": "Nadia",
+        "physics": 82,
+        "chemistry": 84,
+        "math": 79
+    },
+    {
+        "id": 8,
+        "name": "Farhan",
+        "physics": 77,
+        "chemistry": 69,
+        "math": 74
+    },
+    {
+        "id": 9,
+        "name": "Lamia",
+        "physics": 91,
+        "chemistry": 95,
+        "math": 97
+    },
+    {
+        "id": 10,
+        "name": "Omar",
+        "physics": 80,
+        "chemistry": 85,
+        "math": 83
+    }
+]

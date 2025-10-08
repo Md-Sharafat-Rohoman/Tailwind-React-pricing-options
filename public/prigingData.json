@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 29,
+    "description": "The Basic Plan is designed for newcomers to fitness who need access to essential equipment and a comfortable environment to start their journey. Great for people focusing on general fitness and weight loss.",
+    "features": [
+      "Access to gym floor and equipment",
+      "Locker room access",
+      "Free fitness assessment",
+      "Open from 8am - 8pm"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 49,
+    "description": "Our Standard Plan gives you full 24/7 access to the gym and group classes, making it ideal for consistent trainers who want flexibility and variety in their workouts.",
+    "features": [
+      "24/7 gym access",
+      "Locker + shower facility",
+      "2 personal training sessions per month",
+      "Access to group fitness classes"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 79,
+    "description": "The Premium Plan is built for those serious about results. With more personal training sessions, sauna access, and nutrition guidance, it helps you train smarter and recover better.",
+    "features": [
+      "Unlimited group classes",
+      "5 personal training sessions per month",
+      "Sauna and steam room access",
+      "Nutrition & meal planning support"
+    ]
+  }
+ 
+]
